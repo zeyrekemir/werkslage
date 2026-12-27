@@ -4,7 +4,7 @@ Webanwendung für Unternehmen mit mehreren Standorten: Nachweise und Fristen, Au
 
 Eigenes Projekt von Mehmet Emir Zeyrek, Stand Dezember 2026, in Entwicklung. Dieses Repository zeigt das Projekt; der Quellcode ist nicht öffentlich. Alle Bilder zeigen erfundene Demodaten.
 
-![Übersicht mit dem Stand aller Nachweise je Standort](bilder/uebersicht.png)
+![Werkslage im Überblick](bilder/uebersicht.png)
 
 ## Was die Anwendung kann
 
@@ -14,10 +14,6 @@ Eigenes Projekt von Mehmet Emir Zeyrek, Stand Dezember 2026, in Entwicklung. Die
 - **Zahlungen:** Kontoauszüge (CAMT, MT940) einlesen und offenen Posten zuordnen, DATEV-Buchungsstapel exportieren
 - **Selbst entwickelter KI-Assistent:** Ein eigenes, trainiertes Modell (Textklassifikation) erkennt das Thema einer Frage auf Deutsch oder Englisch. Die Antwort wird aus dem Datenbestand berechnet, ohne externen KI-Dienst, und zeigt nie mehr, als die fragende Person sehen darf
 - **Sicherheit:** Rollen und Rechte, Anmeldung in zwei Schritten, Verschlüsselung von Dokumenten und Gehältern, Protokoll
-
-| Auf dem Smartphone | Frage an den Assistenten | Ausgelesenes Dokument |
-|---|---|---|
-| <img src="bilder/handy.png" width="240" alt="Tagesansicht auf dem Smartphone"> | <img src="bilder/frage.png" width="300" alt="Antwort auf die Frage: Wer schuldet uns Geld?"> | <img src="bilder/dokument.png" width="300" alt="Erkannte Angaben aus einem Prüfbericht"> |
 
 ## Technik
 
