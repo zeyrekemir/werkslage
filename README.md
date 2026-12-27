@@ -12,7 +12,7 @@ Eigenes Projekt von Mehmet Emir Zeyrek, Stand Dezember 2026, in Entwicklung. Die
 - **Dokumente:** Angaben aus hochgeladenen Dateien auslesen; gespeichert wird erst, wenn eine Person den Vorschlag bestätigt
 - **E-Rechnung:** XRechnung und ZUGFeRD einlesen, XRechnung 3.0 ausstellen, geprüft mit dem Validator der KoSIT
 - **Zahlungen:** Kontoauszüge (CAMT, MT940) einlesen und offenen Posten zuordnen, DATEV-Buchungsstapel exportieren
-- **Assistent:** beantwortet Fragen zum eigenen Datenbestand, ohne externen KI-Dienst, und sieht nie mehr als die fragende Person
+- **Selbst entwickelter KI-Assistent:** Ein eigenes, trainiertes Modell (Textklassifikation) erkennt das Thema einer Frage auf Deutsch oder Englisch. Die Antwort wird aus dem Datenbestand berechnet, ohne externen KI-Dienst, und zeigt nie mehr, als die fragende Person sehen darf
 - **Sicherheit:** Rollen und Rechte, Anmeldung in zwei Schritten, Verschlüsselung von Dokumenten und Gehältern, Protokoll
 
 | Auf dem Smartphone | Frage an den Assistenten | Ausgelesenes Dokument |
@@ -25,6 +25,7 @@ Eigenes Projekt von Mehmet Emir Zeyrek, Stand Dezember 2026, in Entwicklung. Die
 |---|---|
 | Server | Node.js 24, ohne Framework |
 | Datenbank | SQLite |
+| KI-Assistent | Textklassifikation mit Softmax-Regression, in JavaScript selbst geschrieben, ohne Fremdpakete |
 | Oberfläche | HTML, CSS und JavaScript ohne Build-Schritt |
 | Betrieb | Docker, HTTPS, tägliche Sicherung mit Prüfung |
 | Tests | automatisiert mit `node --test`: Abläufe, Rechte je Rolle, Angriffe auf jede Route, Oberfläche im Browser |
