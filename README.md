@@ -4,7 +4,7 @@ Web application for companies with several sites: records and deadlines, tasks p
 
 Personal project by Mehmet Emir Zeyrek, as of December 2026, in development. This repository presents the project; the source code is not public. All images show made-up demo data.
 
-![Werkslage at a glance](bilder/uebersicht.png)
+![Werkslage at a glance](images/overview.png)
 
 ## What the application does
 
