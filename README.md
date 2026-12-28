@@ -1,35 +1,35 @@
 # Werkslage
 
-Webanwendung für Unternehmen mit mehreren Standorten: Nachweise und Fristen, Aufgaben je Abteilung, Personal und Rechnungen an einem Ort. Oberfläche auf Deutsch und Englisch.
+Web application for companies with several sites: records and deadlines, tasks per department, staff and invoices in one place. The interface is available in German and English.
 
-Eigenes Projekt von Mehmet Emir Zeyrek, Stand Dezember 2026, in Entwicklung. Dieses Repository zeigt das Projekt; der Quellcode ist nicht öffentlich. Alle Bilder zeigen erfundene Demodaten.
+Personal project by Mehmet Emir Zeyrek, as of December 2026, in development. This repository presents the project; the source code is not public. All images show made-up demo data.
 
-![Werkslage im Überblick](bilder/uebersicht.png)
+![Werkslage at a glance](bilder/uebersicht.png)
 
-## Was die Anwendung kann
+## What the application does
 
-- **Nachweise und Fristen:** Prüfungen, Zertifikate und Genehmigungen je Standort, mit Ablaufdatum, Zuständigkeit und Erinnerung
-- **Dokumente:** Angaben aus hochgeladenen Dateien auslesen; gespeichert wird erst, wenn eine Person den Vorschlag bestätigt
-- **E-Rechnung:** XRechnung und ZUGFeRD einlesen, XRechnung 3.0 ausstellen, geprüft mit dem Validator der KoSIT
-- **Zahlungen:** Kontoauszüge (CAMT, MT940) einlesen und offenen Posten zuordnen, DATEV-Buchungsstapel exportieren
-- **Selbst entwickelter KI-Assistent:** Ein eigenes, trainiertes Modell (Textklassifikation) erkennt das Thema einer Frage auf Deutsch oder Englisch. Die Antwort wird aus dem Datenbestand berechnet, ohne externen KI-Dienst, und zeigt nie mehr, als die fragende Person sehen darf
-- **Sicherheit:** Rollen und Rechte, Anmeldung in zwei Schritten, Verschlüsselung von Dokumenten und Gehältern, Protokoll
+- **Records and deadlines:** inspections, certificates and permits per site, with expiry date, responsible person and reminder
+- **Documents:** reads details from uploaded files; nothing is saved until a person confirms the suggestion
+- **E-invoices:** imports XRechnung and ZUGFeRD, issues XRechnung 3.0, checked with the official KoSIT validator
+- **Payments:** imports bank statements (CAMT, MT940), matches them to open items and exports DATEV booking batches
+- **AI assistant I built myself:** my own trained model (text classification) recognises the topic of a question in German or English. The answer is calculated from the company's data, without an external AI service, and never shows more than the person asking is allowed to see
+- **Security:** roles and permissions, two-step login, encryption of documents and salaries, audit log
 
-## Technik
+## Technologies
 
-| Bereich | Einsatz |
+| Area | Used |
 |---|---|
-| Server | Node.js 24, ohne Framework |
-| Datenbank | SQLite |
-| KI-Assistent | Textklassifikation mit Softmax-Regression, in JavaScript selbst geschrieben, ohne Fremdpakete |
-| Oberfläche | HTML, CSS und JavaScript ohne Build-Schritt |
-| Betrieb | Docker, HTTPS, tägliche Sicherung mit Prüfung |
-| Tests | automatisiert mit `node --test`: Abläufe, Rechte je Rolle, Angriffe auf jede Route, Oberfläche im Browser |
+| Server | Node.js 24, without a framework |
+| Database | SQLite |
+| AI assistant | Text classification with softmax regression, written in JavaScript without external packages |
+| Interface | HTML, CSS and JavaScript without a build step |
+| Operation | Docker, HTTPS, daily backup with verification |
+| Tests | automated with `node --test`: workflows, permissions per role, attacks on every route, interface in the browser |
 
-## Noch offen
+## Still open
 
-SAP-Übergabe und Bankdateien sind nicht mit echten Kundensystemen getestet. Eine Prüfung durch unabhängige Sicherheitsfachleute steht aus.
+SAP export and bank files have not been tested with real customer systems. A review by independent security experts is still to come.
 
-## Entwicklung
+## Development
 
-Entwickelt mit Unterstützung von KI.
+Developed with AI assistance.
